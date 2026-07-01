@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+    <meta charset="UTF-8">
+    <title>Recettes Projet SNT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="menu">
+
+    <div class="logo">
+       Recettes Pâtisseries
+    </div>
+
+    <div class="menu-deroulant">
+
+        <button class="bouton-menu">
+            Catégories ▼
+        </button>
+
+        <div class="contenu-menu">
+
+            <a href="recettes/gâteaux.html">Gâteaux</a>
+            <a href="recettes/cupcakes.html">Cupcakes & muffins</a>
+            <a href="recettes/cookies.html">Cookies & biscuits</a>
+            <a href="recettes/brioches.html">Brioches & beignets</a>
+            <a href="recettes/crêpes.html">Crêpes & pancakes</a>
+            <a href="recettes/dessertsf.html">Desserts froids</a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<header class="hero">
+
+    <img src="images/banniere.jpg" alt="Bannière pâtisserie" class="image-banniere">
+
+    <div class="hero-contenu">
+
+        <h1>Recettes Pâtisseries</h1>
+
+        <p class="slogan">
+            Les meilleures recettes maison, simples et gourmandes.
+        </p>
+
+        <div class="barre-recherche">
+            <input
+    type="text" id="recherche" placeholder="Rechercher une recette..."
+>
+        </div>
+        
+        <div id="resultats-recherche"></div>
+
+    </div>
+
+</header>
+
+<div class="vague">
+    <svg viewBox="0 0 1440 150">
+        <path fill="#f7f1eb"
+        d="M0,64L80,80C160,96,320,128,480,122.7C640,117,800,75,960,64C1120,53,1280,75,1360,85.3L1440,96L1440,160L0,160Z">
+        </path>
+    </svg>
+</div>
+
+<section class="recettes-moment">
+
+    <h2>Les recettes du moment</h2>
+
+    <p>
+        Trois recettes gourmandes à ne surtout pas manquer.
+    </p>
+
+    <div class="moment-grid">
+
+        <a href="recettes/recette-pancakes-fluffy.html" class="moment-card">
+
+            <img src="images/pancakes-fluffy.jpg" alt="Pancakes">
+
+            <h3>Pancakes fluffy</h3>
+
+            <span>⏱ 25 min • ⭐ Facile</span>
+
+        </a>
+
+        <a href="recettes/recette-cookies-triplechoco.html" class="moment-card">
+
+            <img src="images/cookie-triplechoco.jpg" alt="Cookies">
+            <h3>Cookies Triple Chocolat</h3>
+
+            <span>⏱ 20 min • ⭐ Moyen</span>
+
+        </a>
+
+        <a href="recettes/brownie-fondants.html" class="moment-card">
+
+            <img src="images/brownie.jpg" alt="Brownies">
+
+            <h3>Brownies fondants</h3>
+
+            <span>⏱ 35 min • ⭐ Facile</span>
+
+        </a>
+
+    </div>
+
+</section>
+<h2 class="titre-categories">
+    Découvrir les catégories
+</h2>
+<div class="categories">
+
+
+
+    <a href="recettes/gâteaux.html" class="categorie" data-nom="gâteaux layer cake">
+        <img src="images/layercake.jpg" alt="Gâteaux">
+        <p>Gâteaux</p>
+    </a>
+
+    <a href="recettes/cupcakes.html" class="categorie" data-nom="cupcakes muffins">
+        <img src="images/cupcake.jpg" alt="Cupcakes&Muffins">
+        <p>Cupcakes & muffins</p>
+    </a>
+
+   <a href="recettes/cookies.html" class="categorie" data-nom="cookies biscuits">
+        <img src="images/cookies.jpg" alt="Cookies&Biscuits">
+        <p>Cookies & biscuits</p>
+    </a>
+
+    <a href="recettes/brioches.html" class="categorie" data-nom="brioches beignets">
+        <img src="images/cinnamons.jpg" alt="Brioches&Beignets">
+        <p>Brioches & beignets</p>
+    </a>
+
+    <a href="recettes/crêpes.html" class="categorie" data-nom="crêpes pancakes gaufres churros">
+        <img src="images/pancakes.jpg" alt="Crêpes,Gauffres...">
+        <p>Crêpes & pancakes</p>
+    </a>
+
+   <a href="recettes/dessertsf.html" class="categorie" data-nom="desserts froids tiramisu mousse">
+        <img src="images/tiramisu.jpg" alt="Desserts froids">
+        <p>Desserts froids</p>
+    </a>
+
+</div>
+<footer>
+
+    <h3>Recettes Pâtisseries 🍰</h3>
+
+    <p>
+        Des recettes gourmandes faites avec passion.
+    </p>
+
+    <p class="copyright">
+        © 2026 Tous droits réservés
+    </p>
+
+</footer>
+
+<a href="#" class="retour-haut">
+    ⬆
+</a>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
